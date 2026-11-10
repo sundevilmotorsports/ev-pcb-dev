@@ -334,28 +334,30 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
+			(property "Reference" "D2"
+				(at -1.2701 2.54 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Value" "D"
-				(at 0 -2.54 0)
+			(property "Value" "BAS116"
+				(at 1.2699 2.54 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
+					(justify left)
 				)
 			)
-			(property "Footprint" ""
-				(at 0 0 0)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at -1.524 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -365,8 +367,8 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
-				(at 0 0 0)
+			(property "Datasheet" "https://www.nexperia.com/product/BAS116"
+				(at -1.524 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -377,7 +379,7 @@
 				)
 			)
 			(property "Description" "Diode"
-				(at 0 0 0)
+				(at 0.762 -6.096 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -388,7 +390,7 @@
 				)
 			)
 			(property "Sim.Device" "D"
-				(at 0 0 0)
+				(at -0.762 -7.366 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -399,7 +401,7 @@
 				)
 			)
 			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
+				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -471,9 +473,9 @@
 			)
 			(symbol "D_1_1"
 				(pin passive line
-					(at -3.81 0 0)
+					(at 3.81 0 180)
 					(length 2.54)
-					(name "K"
+					(name "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -488,10 +490,10 @@
 						)
 					)
 				)
-				(pin passive line
-					(at 3.81 0 180)
+				(pin no_connect line
+					(at 0 2.54 270)
 					(length 2.54)
-					(name "A"
+					(name "NC"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -499,6 +501,24 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1637,12 +1657,6 @@
 		(uuid "4ab9bcbf-4ae4-4847-a99a-81692484e4a9")
 	)
 	(junction
-		(at 147.32 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76e758c1-bbba-41d5-bcb9-eb5c47029e47")
-	)
-	(junction
 		(at 147.32 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1659,6 +1673,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c71f9156-4525-4448-8793-d30e316bc107")
+	)
+	(junction
+		(at 147.32 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cc4fc4e1-7d9e-47ac-a9cf-ffb8ea8209ce")
 	)
 	(junction
 		(at 78.74 133.35)
@@ -1872,6 +1892,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 104.14) (xy 147.32 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47692ef4-4ab5-49e7-984a-3ab1ed0e6bcf")
+	)
+	(wire
+		(pts
 			(xy 167.64 81.28) (xy 167.64 92.71)
 		)
 		(stroke
@@ -1892,7 +1922,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 96.52) (xy 147.32 96.52)
+			(xy 90.17 95.25) (xy 147.32 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2182,16 +2212,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 104.14) (xy 147.32 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f240f906-4535-4f69-b37a-564331143ba0")
-	)
-	(wire
-		(pts
 			(xy 86.36 76.2) (xy 86.36 95.25)
 		)
 		(stroke
@@ -2212,7 +2232,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 83.82) (xy 90.17 96.52)
+			(xy 90.17 83.82) (xy 90.17 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2273,7 +2293,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Molex_Micro-Fit_3.0_0436500215"
+		(property "Value" "Molex_Micro-Fit"
 			(at 175.26 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2840,7 +2860,7 @@
 	)
 	(symbol
 		(lib_id "Device:D")
-		(at 147.32 100.33 270)
+		(at 147.32 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2858,7 +2878,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "BAS116"
@@ -2869,11 +2889,11 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 147.32 100.33 0)
+			(at 157.48 101.854 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2884,7 +2904,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.nexperia.com/product/BAS116"
-			(at 147.32 100.33 0)
+			(at 157.48 101.854 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2895,7 +2915,7 @@
 			)
 		)
 		(property "Description" "Diode"
-			(at 147.32 100.33 0)
+			(at 153.416 99.568 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2906,7 +2926,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 147.32 100.33 0)
+			(at 154.686 101.092 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2917,7 +2937,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 147.32 100.33 0)
+			(at 151.13 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2927,11 +2947,14 @@
 				)
 			)
 		)
-		(pin "2"
+		(pin "3"
 			(uuid "4a0782b6-64cb-46c4-a8f8-27327d02a032")
 		)
 		(pin "1"
 			(uuid "47ae2723-4a39-401f-af57-9e852d8af1ba")
+		)
+		(pin "2"
+			(uuid "b4226aa4-1c8d-40a3-9135-745061d1fcf5")
 		)
 		(instances
 			(project "highvoltageindicator_2026"
