@@ -2548,7 +2548,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LM4060A25EDBZR"
+		(property "Value" "LM4040A41IDBZR"
 			(at 148.844 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
