@@ -1620,6 +1620,136 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "4."
+		(exclude_from_sim no)
+		(at 181.61 85.09 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "35f2b776-3863-4ee9-939b-3ef3d788613a")
+	)
+	(text ""
+		(exclude_from_sim no)
+		(at 60.96 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "944c5e37-fd36-4705-b3d3-d6dac7af23c3")
+	)
+	(text "1."
+		(exclude_from_sim no)
+		(at 74.93 90.17 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "d4d6b5b4-ef6b-4ea4-a649-018870684948")
+	)
+	(text "2."
+		(exclude_from_sim no)
+		(at 134.62 80.01 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "ddc3f652-0b8c-4a65-bdd5-46c88aa5f25c")
+	)
+	(text "3."
+		(exclude_from_sim no)
+		(at 153.67 106.68 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "ef57a77b-49ad-494d-b8d9-afe1c3d01380")
+	)
+	(text_box "3. This block protects the Comparators IN+ input mentioned earlier. At lower voltages (50V-60V), D2 seperates U3 and ensures IN+ has accurate voltage reading dictated entirely by the voltage divider, ensuring a consistent high output at around 55V from the tractive system. At higher voltages, D2 becomes forward biased, allowing U3 to clamp\nIN+ and prevent excessive input voltage. At 380V IN+ measures around 3V."
+		(exclude_from_sim no)
+		(at 233.68 82.9969 0)
+		(size 39.37 28.4838)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "12e63ec3-8f6e-4e2e-ae02-d2c90c1c1eff")
+	)
+	(text_box "1. This first block is to provide a stable 4.096V supply to the comparator. R1-R4 limit current and U2 provides a steady regulated voltage. C1 is a supply decoupling capaictor to filter fast disturbances and absorb transients."
+		(exclude_from_sim no)
+		(at 233.68 26.67 0)
+		(size 38.1 17.78)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "3bb5f717-a425-4799-af3c-3155c5835002")
+	)
+	(text_box "2. R5-R8 and R12 create a voltage divider for our compartator input. The comparator uses its internal 1.242V reference. At approximately 55V, the compators input reaches its reference voltage and outputs a high digital signal to the MOSFET."
+		(exclude_from_sim no)
+		(at 233.68 53.85 0)
+		(size 38.1 17.27)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "6088e949-4187-4758-aa57-1d56f8e22eeb")
+	)
+	(text_box "4. This block turns the LED on and off using the comparator's output signal to control the MOSFET. R9-R11 limit LED current and distribute voltage/power stress. R13 is the MOSFET gate resistor and limits the brief current when the comparator charges or discharges Q1's gate capacitance. R14 is a pull-down resistor that ensures Q1's gate voltage is pulled toward HV− when U1 is not driving it, keeping the MOSFET OFF."
+		(exclude_from_sim no)
+		(at 233.68 118.11 0)
+		(size 39.37 28.4838)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "c3e736f2-15d4-42a5-bd94-8d1d72e40f00")
+	)
 	(junction
 		(at 124.46 93.98)
 		(diameter 0)
@@ -2548,7 +2678,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LM4040A41IDBZR"
+		(property "Value" "LM4060A25EDBZR"
 			(at 148.844 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3069,7 +3199,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LM4060A41EDBZR"
+		(property "Value" "LM4040A41IDBZR"
 			(at 59.182 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
