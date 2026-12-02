@@ -6,4 +6,5 @@
 	(lib (name "Fuseplease") (type "KiCad") (uri "${SDM_EV_PCB_DEV_GITHUB}/sdm27ev/sdm27ev-cell-tap-fuses/Fuseplease.pretty") (options "") (descr ""))
 	(lib (name "BM07B_GHS_TBT") (type "KiCad") (uri "${SDM_EV_PCB_DEV_GITHUB}/sdm27ev/sdm27ev-cell-tap-fuses/BM07B_GHS_TBT") (options "") (descr ""))
 	(lib (name "S13B-XASK-1") (type "KiCad") (uri "${SDM_EV_PCB_DEV_GITHUB}/sdm27ev/sdm27ev-cell-tap-fuses/S13B-XASK-1.pretty") (options "") (descr ""))
+	(lib (name "footprints") (type "KiCad") (uri "${KIPRJMOD}/ul_S07B-PASK-2-LF-SN-/footprints.pretty") (options "") (descr ""))
 )
