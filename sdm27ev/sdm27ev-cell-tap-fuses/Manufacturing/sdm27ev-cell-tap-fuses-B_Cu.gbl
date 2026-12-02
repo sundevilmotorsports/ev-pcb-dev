@@ -1,0 +1,81 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
+%TF.CreationDate,2026-11-30T22:54:42-07:00*%
+%TF.ProjectId,sdm27ev-cell-tap-fuses,73646d32-3765-4762-9d63-656c6c2d7461,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Copper,L2,Bot*%
+%TF.FilePolarity,Positive*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-11-30 22:54:42*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+G04 Aperture macros list*
+%AMRoundRect*
+0 Rectangle with rounded corners*
+0 $1 Rounding radius*
+0 $2 $3 $4 $5 $6 $7 $8 $9 X,Y pos of 4 corners*
+0 Add a 4 corners polygon primitive as box body*
+4,1,4,$2,$3,$4,$5,$6,$7,$8,$9,$2,$3,0*
+0 Add four circle primitives for the rounded corners*
+1,1,$1+$1,$2,$3*
+1,1,$1+$1,$4,$5*
+1,1,$1+$1,$6,$7*
+1,1,$1+$1,$8,$9*
+0 Add four rect primitives between the rounded corners*
+20,1,$1+$1,$2,$3,$4,$5,0*
+20,1,$1+$1,$4,$5,$6,$7,0*
+20,1,$1+$1,$6,$7,$8,$9,0*
+20,1,$1+$1,$8,$9,$2,$3,0*%
+G04 Aperture macros list end*
+%TA.AperFunction,ComponentPad*%
+%ADD10RoundRect,0.250000X-0.600000X-0.725000X0.600000X-0.725000X0.600000X0.725000X-0.600000X0.725000X0*%
+%TD*%
+%TA.AperFunction,ComponentPad*%
+%ADD11O,1.700000X1.950000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+%TO.P,J3,1,Pin_1_1*%
+%TO.N,Net-(J3-Pin_1)*%
+X85000000Y-107440000D03*
+D11*
+%TO.P,J3,2,Pin_2_2*%
+%TO.N,Net-(J3-Pin_2)*%
+X87500000Y-107440000D03*
+%TO.P,J3,3,Pin_3_3*%
+%TO.N,Net-(J3-Pin_3)*%
+X90000000Y-107440000D03*
+%TO.P,J3,4,Pin_4_4*%
+%TO.N,Net-(J3-Pin_4)*%
+X92500000Y-107440000D03*
+%TO.P,J3,5,Pin_5_5*%
+%TO.N,Net-(J3-Pin_5)*%
+X95000000Y-107440000D03*
+%TO.P,J3,6,Pin_6_6*%
+%TO.N,Net-(J3-Pin_6)*%
+X97500000Y-107440000D03*
+%TO.P,J3,7,Pin_7_7*%
+%TO.N,Net-(J3-Pin_7)*%
+X100000000Y-107440000D03*
+%TO.P,J3,8,Pin_8_8*%
+%TO.N,Net-(J3-Pin_8)*%
+X102500000Y-107440000D03*
+%TO.P,J3,9,Pin_9_9*%
+%TO.N,Net-(J3-Pin_9)*%
+X105000000Y-107440000D03*
+%TO.P,J3,10,Pin_10_10*%
+%TO.N,Net-(J3-Pin_10)*%
+X107500000Y-107440000D03*
+%TO.P,J3,11,Pin_11_11*%
+%TO.N,Net-(J3-Pin_11)*%
+X110000000Y-107440000D03*
+%TO.P,J3,12,Pin_12_12*%
+%TO.N,Net-(J3-Pin_12)*%
+X112500000Y-107440000D03*
+%TO.P,J3,13,Pin_13_13*%
+%TO.N,Net-(J3-Pin_13)*%
+X115000000Y-107440000D03*
+%TD*%
+M02*
