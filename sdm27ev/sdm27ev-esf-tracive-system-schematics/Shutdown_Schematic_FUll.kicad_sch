@@ -3448,26 +3448,6 @@
 		)
 		(uuid "05eca118-f18f-4d84-af01-4eeaf8ea2778")
 	)
-	(text "12AWG"
-		(exclude_from_sim no)
-		(at 231.14 167.64 0)
-		(effects
-			(font
-				(size 1.905 1.905)
-			)
-		)
-		(uuid "0729ff15-1700-4548-b226-88a15629fc69")
-	)
-	(text "12AWG"
-		(exclude_from_sim no)
-		(at 36.576 162.56 0)
-		(effects
-			(font
-				(size 1.905 1.905)
-			)
-		)
-		(uuid "0f035ad3-a506-480c-83ed-6d734f5e846b")
-	)
 	(text "TSMP -"
 		(exclude_from_sim no)
 		(at 233.934 161.544 0)
@@ -3478,7 +3458,7 @@
 		)
 		(uuid "30f917d3-a129-4c78-aa85-4bd4ef3f07de")
 	)
-	(text "BMS, IMD, and BSPD separate circuits, input signals are latched externally\nAll Kill Signals are grounded when there is a fault"
+	(text "BMS, IMD, and BSPD separate circuits, input signals are latched externally"
 		(exclude_from_sim no)
 		(at 149.86 18.796 0)
 		(effects
@@ -3510,14 +3490,12 @@
 		)
 		(uuid "7a8e30df-dcf7-414e-8391-88ad8d3d0951")
 	)
-	(text "(TSMPs are physically same connector)"
+	(text " TSMP + and - both physically go to\n the same ATHP042P25EL TSMP connector, \n but are separate here for easier schematic \n readability"
 		(exclude_from_sim no)
-		(at 226.568 142.494 0)
+		(at 234.696 138.176 0)
 		(effects
 			(font
 				(size 1.27 1.27)
-				(thickness 0.254)
-				(bold yes)
 			)
 		)
 		(uuid "8b6b2ca0-6fcf-474a-9469-3b3d6ad15a34")
@@ -3544,7 +3522,7 @@
 		)
 		(uuid "ab7267f7-b14e-4604-86b2-cb0941ff8062")
 	)
-	(text "2/0 AWG"
+	(text "2 AWG"
 		(exclude_from_sim no)
 		(at 167.64 155.702 0)
 		(effects
@@ -3649,12 +3627,6 @@
 		(uuid "575d0411-d8c0-4ed8-a9cd-a4e2c804456d")
 	)
 	(junction
-		(at 104.14 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5ba69825-cbb7-4162-9183-93a9a2442e29")
-	)
-	(junction
 		(at 66.04 160.02)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3713,6 +3685,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1689c7b-ed8a-4863-a824-5efa4e4a8147")
+	)
+	(junction
+		(at 110.49 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "eea4e9ec-1d27-493f-ac64-76495a025ae7")
 	)
 	(junction
 		(at 85.09 148.59)
@@ -3824,16 +3802,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 115.57) (xy 77.47 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "15ab6e90-9978-4335-bc04-d9792cb865a9")
-	)
-	(wire
-		(pts
 			(xy 72.39 25.4) (xy 72.39 58.42)
 		)
 		(stroke
@@ -3893,6 +3861,16 @@
 			(type default)
 		)
 		(uuid "1f5920df-362b-4457-9f27-75bfdcd20230")
+	)
+	(wire
+		(pts
+			(xy 63.5 115.57) (xy 71.12 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f92684e-7ed9-4894-b75b-f3606f676926")
 	)
 	(wire
 		(pts
@@ -4074,6 +4052,17 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 120.65) (xy 203.2 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+			(color 65 62 255 1)
+		)
+		(uuid "41dcbc6e-3b33-4912-9a6a-11411edc5dad")
+	)
+	(wire
+		(pts
 			(xy 101.6 99.06) (xy 106.68 99.06)
 		)
 		(stroke
@@ -4081,6 +4070,16 @@
 			(type default)
 		)
 		(uuid "41e040f7-635b-4630-8705-ff6def64f73f")
+	)
+	(wire
+		(pts
+			(xy 110.49 115.57) (xy 110.49 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "427f03ed-d729-4040-8b99-aed23be163a9")
 	)
 	(wire
 		(pts
@@ -4168,16 +4167,6 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 120.65) (xy 104.14 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5201c941-a72b-4e54-9934-40761deb0df0")
-	)
-	(wire
-		(pts
 			(xy 171.45 151.13) (xy 179.07 151.13)
 		)
 		(stroke
@@ -4208,6 +4197,16 @@
 			(color 65 62 255 1)
 		)
 		(uuid "542a72b9-b9f0-4595-9f9b-e85d5d3accfa")
+	)
+	(wire
+		(pts
+			(xy 83.82 115.57) (xy 91.44 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5694fe88-8e68-4ea3-8942-f20f07476972")
 	)
 	(wire
 		(pts
@@ -4253,7 +4252,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 115.57) (xy 58.42 115.57)
+			(xy 44.45 115.57) (xy 50.8 115.57)
 		)
 		(stroke
 			(width 0)
@@ -4458,16 +4457,6 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 115.57) (xy 19.05 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7b47876b-d396-4f0b-9b9f-a6e34a8dd441")
-	)
-	(wire
-		(pts
 			(xy 245.11 36.83) (xy 260.35 36.83)
 		)
 		(stroke
@@ -4537,16 +4526,6 @@
 			(color 65 62 255 1)
 		)
 		(uuid "9608d7f3-bd6b-4f6f-b63e-c176770fc6e5")
-	)
-	(wire
-		(pts
-			(xy 71.12 115.57) (xy 77.47 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "977fe73f-2a8c-48d0-9686-d99f86bb016f")
 	)
 	(wire
 		(pts
@@ -4696,7 +4675,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 120.65) (xy 203.2 120.65)
+			(xy 104.14 120.65) (xy 110.49 120.65)
 		)
 		(stroke
 			(width 0)
@@ -5039,6 +5018,16 @@
 	)
 	(wire
 		(pts
+			(xy 104.14 115.57) (xy 110.49 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e27928f2-cb70-4d9f-bc77-04f86d4d4c3a")
+	)
+	(wire
+		(pts
 			(xy 147.32 67.31) (xy 148.59 67.31)
 		)
 		(stroke
@@ -5145,7 +5134,7 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 115.57) (xy 40.64 115.57)
+			(xy 29.21 115.57) (xy 31.75 115.57)
 		)
 		(stroke
 			(width 0)
@@ -5398,7 +5387,7 @@
 			(uuid "5a3cffc5-ab59-4f76-b136-d98c8bd48ac0")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K6")
 					(unit 1)
@@ -5476,7 +5465,7 @@
 			(uuid "fa07d349-7445-4394-9d48-e683af5ae264")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR011")
 					(unit 1)
@@ -5554,7 +5543,7 @@
 			(uuid "e7683243-09d1-4336-9a9e-8f05083d1dc0")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R9")
 					(unit 1)
@@ -5564,7 +5553,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x01_Row_Letter_First")
-		(at 48.26 115.57 180)
+		(at 39.37 115.57 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5574,7 +5563,7 @@
 		(dnp no)
 		(uuid "0c1d447d-37b2-44c7-88b6-7e6e515f9040")
 		(property "Reference" "J2"
-			(at 47.244 109.728 0)
+			(at 38.354 109.728 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5584,8 +5573,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "HV_Interlock"
-			(at 53.086 112.268 0)
+		(property "Value" "HV Interlock"
+			(at 43.942 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5596,7 +5585,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 115.57 0)
+			(at 39.37 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5607,7 +5596,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 115.57 0)
+			(at 39.37 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5618,7 +5607,7 @@
 			)
 		)
 		(property "Description" "HVSL1000082A170"
-			(at 47.752 118.872 0)
+			(at 39.624 118.618 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5634,7 +5623,7 @@
 			(uuid "31e0d290-f64f-4f04-bee7-90f5bcea527b")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "J2")
 					(unit 1)
@@ -5711,7 +5700,7 @@
 			(uuid "f5d2fd61-5b14-4e73-b1da-0525ddb14530")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "TP1")
 					(unit 1)
@@ -5790,7 +5779,7 @@
 			(uuid "d33bb246-4f00-4f4d-af0b-08d12bd132f1")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW4")
 					(unit 1)
@@ -5868,7 +5857,7 @@
 			(uuid "1ff77616-7f6e-4099-9cdf-91ddcf3f45cf")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R10")
 					(unit 1)
@@ -5983,7 +5972,7 @@
 			(uuid "fa72e594-3e5e-452d-bb4d-9a05cb8c700d")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "GLV_Battery")
 					(unit 1)
@@ -6061,7 +6050,7 @@
 			(uuid "583b41d4-3384-4e58-a6e8-f1ee735de344")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR07")
 					(unit 1)
@@ -6231,7 +6220,7 @@
 			(uuid "d8669a9b-fb1a-493c-a6d2-78fff26dd885")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "Q3")
 					(unit 1)
@@ -6316,7 +6305,7 @@
 			(uuid "430c70b8-37f0-48d0-86c2-0320c5ba77bd")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K4")
 					(unit 1)
@@ -6393,7 +6382,7 @@
 			(uuid "98db12d8-cd57-425e-ba7a-e06f59f88745")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "TP2")
 					(unit 1)
@@ -6570,7 +6559,7 @@
 			(uuid "2a644b8b-ebfd-4038-beab-b8ee13c8fa99")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K3")
 					(unit 1)
@@ -6652,7 +6641,7 @@
 			(uuid "51f2b95b-2a44-43f5-b4ce-860d0e4efef7")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R2")
 					(unit 1)
@@ -6730,7 +6719,7 @@
 			(uuid "33dd7674-0200-4fd3-aacf-66acbc4027df")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR014")
 					(unit 1)
@@ -6780,7 +6769,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "HSJ...smth"
+		(property "Datasheet" "HSA...smth"
 			(at 153.67 153.162 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6808,7 +6797,7 @@
 			(uuid "7151bb0d-12db-4db6-89ae-c11e86f714d4")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "F2")
 					(unit 1)
@@ -6893,7 +6882,7 @@
 			(uuid "d3fbe91a-2e4b-44e3-b3f3-fe176456f215")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K7")
 					(unit 1)
@@ -6971,7 +6960,7 @@
 			(uuid "11f4c0b3-6d43-4957-aff8-1ba3713cb725")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR05")
 					(unit 1)
@@ -7049,7 +7038,7 @@
 			(uuid "b88f42e1-c86a-4587-a151-32b0ac4e6db6")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R7")
 					(unit 1)
@@ -7127,7 +7116,7 @@
 			(uuid "99bc3abb-1ad0-498a-bb97-04a0efd6ea0a")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR016")
 					(unit 1)
@@ -7205,7 +7194,7 @@
 			(uuid "b9afc19a-da07-4528-950c-3d5645bd1dbf")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR015")
 					(unit 1)
@@ -7284,7 +7273,7 @@
 			(uuid "96321c59-2a72-463d-89d6-8089e6bee7b6")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW1")
 					(unit 1)
@@ -7374,9 +7363,89 @@
 			(uuid "b838e154-418e-48e8-ac27-60566e493d12")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x01_Row_Letter_First")
+		(at 78.74 115.57 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7b66051f-4be3-49ed-b729-3fac6dff2a08")
+		(property "Reference" "J5"
+			(at 75.946 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "TSMP Interlock"
+			(at 70.612 112.522 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 78.74 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 78.74 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "ATHP062S25EL-S2"
+			(at 77.978 118.364 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "a1"
+			(uuid "c755cdb7-b60c-409b-96bc-9558698c08da")
+		)
+		(pin "b1"
+			(uuid "449e9a0d-928f-42be-b606-47d919c0a1b4")
+		)
+		(instances
+			(project "ESF_Shutdown_Circuit"
+				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -7544,7 +7613,7 @@
 			(uuid "9c9c31ac-b615-4970-8788-287ee3ac9735")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "Q2")
 					(unit 1)
@@ -7622,7 +7691,7 @@
 			(uuid "56439c42-0a1f-4c36-b517-53128e88d6fc")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "F1")
 					(unit 1)
@@ -7700,7 +7769,7 @@
 			(uuid "210bc910-f231-4e7c-907d-dbcbce5926be")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR01")
 					(unit 1)
@@ -7778,7 +7847,7 @@
 			(uuid "f71a576c-b525-4deb-a6ac-63b9d1203607")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR04")
 					(unit 1)
@@ -7856,7 +7925,7 @@
 			(uuid "2493dfaa-8ebf-4fa9-bc8c-dd1d70cdd56d")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR09")
 					(unit 1)
@@ -7957,7 +8026,7 @@
 			(uuid "ab6b532a-b0d6-429e-bd97-bb35cc50f9f8")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "D1")
 					(unit 1)
@@ -8035,7 +8104,7 @@
 			(uuid "7d660aa4-fd66-421a-8059-e4e265a99fcb")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "C1")
 					(unit 1)
@@ -8132,7 +8201,7 @@
 			(uuid "2f125503-10f7-4627-9522-171b29d1523e")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "J4")
 					(unit 1)
@@ -8233,7 +8302,7 @@
 			(uuid "1d1af223-2a98-4a72-922f-1029e4b8379b")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "D3")
 					(unit 1)
@@ -8315,7 +8384,7 @@
 			(uuid "f94e96de-bc3e-4ed9-aa9f-9a9f71e70fa8")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R1")
 					(unit 1)
@@ -8395,7 +8464,7 @@
 			(uuid "150ad4b4-ac74-4307-81e4-85a1c09cc7bd")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R6")
 					(unit 1)
@@ -8473,7 +8542,7 @@
 			(uuid "d4214caf-513f-41e2-b580-a6e23f3c8e1a")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR08")
 					(unit 1)
@@ -8553,7 +8622,7 @@
 			(uuid "07869d27-804d-49b1-a1a7-ca89093f4b74")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R4")
 					(unit 1)
@@ -8631,7 +8700,7 @@
 			(uuid "a190e76c-c700-4db5-8354-043213f4a2fb")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR03")
 					(unit 1)
@@ -8746,7 +8815,7 @@
 			(uuid "2a1a7086-10b1-47d7-9eb1-00367c37e3e4")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "TS_Battery")
 					(unit 1)
@@ -8836,7 +8905,7 @@
 			(uuid "3e4c976a-f4c1-402b-aa49-947eeaf4ec3a")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "D6")
 					(unit 1)
@@ -8915,7 +8984,7 @@
 			(uuid "ed1942f5-6436-474e-adb3-2b0b762d00a1")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW5")
 					(unit 1)
@@ -8994,7 +9063,7 @@
 			(uuid "2c3de1a8-248d-4d92-a659-18647e01b3fa")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW6")
 					(unit 1)
@@ -9072,7 +9141,7 @@
 			(uuid "164e4b00-4fdd-41e7-b90d-ab48dbc51b2d")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR02")
 					(unit 1)
@@ -9082,7 +9151,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x01_Row_Letter_First")
-		(at 26.67 115.57 180)
+		(at 24.13 115.57 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9092,7 +9161,7 @@
 		(dnp no)
 		(uuid "b950dd2c-7c9e-400c-b5df-8f28c64cd4a0")
 		(property "Reference" "J1"
-			(at 24.13 109.982 0)
+			(at 21.59 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9102,8 +9171,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "MSD_Interlock"
-			(at 19.812 112.268 0)
+		(property "Value" "MSD Interlock"
+			(at 17.272 112.268 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9114,7 +9183,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 26.67 115.57 0)
+			(at 24.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9125,7 +9194,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 26.67 115.57 0)
+			(at 24.13 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9136,7 +9205,7 @@
 			)
 		)
 		(property "Description" "MSDXLM000"
-			(at 26.416 118.11 0)
+			(at 23.368 118.618 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9152,7 +9221,7 @@
 			(uuid "2ce264e3-a145-4cf7-a3f8-69b82b10d480")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "J1")
 					(unit 1)
@@ -9329,7 +9398,7 @@
 			(uuid "f04277d8-4a72-4e8d-b1ab-4c21b9bc89a7")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K1")
 					(unit 1)
@@ -9339,7 +9408,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x01_Row_Letter_First")
-		(at 66.04 115.57 180)
+		(at 58.42 115.57 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9349,7 +9418,7 @@
 		(dnp no)
 		(uuid "c1823618-5ba6-4efd-9222-91e157f73525")
 		(property "Reference" "J3"
-			(at 63.246 109.982 0)
+			(at 55.626 109.982 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9360,7 +9429,7 @@
 			)
 		)
 		(property "Value" "Energy Meter Interlock"
-			(at 54.356 112.522 0)
+			(at 46.736 112.522 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9371,7 +9440,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 66.04 115.57 0)
+			(at 58.42 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9382,7 +9451,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 66.04 115.57 0)
+			(at 58.42 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9393,7 +9462,7 @@
 			)
 		)
 		(property "Description" "MSDXLM000"
-			(at 65.278 118.364 0)
+			(at 57.658 118.364 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9409,7 +9478,7 @@
 			(uuid "d24b61c1-53a6-4141-86d8-1c8e37a9cc50")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "J3")
 					(unit 1)
@@ -9579,9 +9648,89 @@
 			(uuid "0a391d90-e0fb-4229-9c45-fbc326afb4bc")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_02x01_Row_Letter_First")
+		(at 99.06 115.57 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cd509424-d2c3-40e3-82a1-58e1c0a27cc4")
+		(property "Reference" "J6"
+			(at 96.266 109.982 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Charger Interlock"
+			(at 90.932 112.522 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 99.06 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 99.06 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "HVSL630062A10611"
+			(at 98.298 118.364 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "a1"
+			(uuid "94147f05-1961-4402-960e-74cb1e79ff5f")
+		)
+		(pin "b1"
+			(uuid "154b5a71-6c1a-41ef-a446-3bc990f49c4d")
+		)
+		(instances
+			(project "ESF_Shutdown_Circuit"
+				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -9661,7 +9810,7 @@
 			(uuid "4075f3ff-ba0d-4fd2-b366-adf9929b24c0")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R3")
 					(unit 1)
@@ -9838,7 +9987,7 @@
 			(uuid "216d8a9d-5a1a-4ef5-a2ba-24a75a1725f4")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K2")
 					(unit 1)
@@ -9918,7 +10067,7 @@
 			(uuid "2946c0c5-4f76-4814-8fc0-307fa21e304f")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R5")
 					(unit 1)
@@ -10008,7 +10157,7 @@
 			(uuid "90b3e7ca-70b1-4e9d-a59d-e59d628c8543")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "D4")
 					(unit 1)
@@ -10109,7 +10258,7 @@
 			(uuid "828c2ce5-df9f-4075-8ab3-69b1f1895eb7")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "D2")
 					(unit 1)
@@ -10187,7 +10336,7 @@
 			(uuid "d17ea5e3-0c5d-4a8d-b4dd-c1b667d815f0")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "R11")
 					(unit 1)
@@ -10266,7 +10415,7 @@
 			(uuid "29b44098-8b19-4f2a-aa7d-3df282c43c67")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW3")
 					(unit 1)
@@ -10345,7 +10494,7 @@
 			(uuid "9d840467-1d52-4e96-b6af-7cc307837540")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW7")
 					(unit 1)
@@ -10430,7 +10579,7 @@
 			(uuid "bcec3385-fb72-48a9-a5aa-8111cec4a34d")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "K8")
 					(unit 1)
@@ -10508,7 +10657,7 @@
 			(uuid "8e0f4906-1f60-43ff-bfe5-e8164b03dd19")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "#PWR06")
 					(unit 1)
@@ -10587,7 +10736,7 @@
 			(uuid "3f1e23bf-de49-4372-a7aa-5477aad103a1")
 		)
 		(instances
-			(project "Shutdown_Circuit_Full"
+			(project "ESF_Shutdown_Circuit"
 				(path "/34aa4959-1f44-4199-a4aa-05bf7ff8c18b"
 					(reference "SW2")
 					(unit 1)
