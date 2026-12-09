@@ -321,194 +321,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D"
-				(at 0 2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "D"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_1_1"
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1600,6 +1412,48 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "45J6K8E"
+		(exclude_from_sim no)
+		(at 161.29 77.724 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "36cc8479-acef-4869-b990-86efac323292")
+	)
+	(text "45J6K8E"
+		(exclude_from_sim no)
+		(at 161.036 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "69a1b01d-fc36-44cf-855c-cc6c31f333e3")
+	)
+	(text "45J6K8E"
+		(exclude_from_sim no)
+		(at 161.29 54.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9b31694f-6fe4-4ca2-aa83-1ab8eceefb3e")
+	)
+	(text "Three 6.8k Current limiting resistors\nImax = 378/20400 = 18.53mA\nEach rated for 5W; P=(.01853^2)(20400)/3\nP = 2.31W per resistor.\n"
+		(exclude_from_sim no)
+		(at 199.644 71.374 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "b8022f6a-b73e-4410-a6d0-10e144e3d49e")
+	)
 	(junction
 		(at 124.46 93.98)
 		(diameter 0)
@@ -1637,16 +1491,16 @@
 		(uuid "4ab9bcbf-4ae4-4847-a99a-81692484e4a9")
 	)
 	(junction
-		(at 147.32 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "76e758c1-bbba-41d5-bcb9-eb5c47029e47")
-	)
-	(junction
 		(at 147.32 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99f5a817-a8ac-4166-8340-7e585cf8a9a0")
+	)
+	(junction
+		(at 147.32 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1cf5a38-cc22-4672-8c4e-721404821f35")
 	)
 	(junction
 		(at 87.63 133.35)
@@ -2182,7 +2036,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 104.14) (xy 147.32 107.95)
+			(xy 147.32 96.52) (xy 147.32 107.95)
 		)
 		(stroke
 			(width 0)
@@ -2697,7 +2551,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "6.8k"
 			(at 170.18 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2730,7 +2584,7 @@
 				)
 			)
 		)
-		(property "Description" "CRGH2512J33K"
+		(property "Description" "45J6K8E"
 			(at 167.64 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2833,110 +2687,6 @@
 			(project "highvoltageindicator_2026"
 				(path "/791bedc7-ef25-4412-9494-b7d0090ea594"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 147.32 100.33 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "61949dc1-d771-45e2-8296-4346a121bbd4")
-		(property "Reference" "D2"
-			(at 149.86 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAS116"
-			(at 149.86 101.5999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 147.32 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.nexperia.com/product/BAS116"
-			(at 147.32 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 147.32 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 147.32 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 147.32 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4a0782b6-64cb-46c4-a8f8-27327d02a032")
-		)
-		(pin "1"
-			(uuid "47ae2723-4a39-401f-af57-9e852d8af1ba")
-		)
-		(instances
-			(project "highvoltageindicator_2026"
-				(path "/791bedc7-ef25-4412-9494-b7d0090ea594"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3930,7 +3680,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "6.8k"
 			(at 170.18 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3963,7 +3713,7 @@
 				)
 			)
 		)
-		(property "Description" "CRGH2512J33K"
+		(property "Description" "45J6K8E"
 			(at 167.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4179,7 +3929,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "6.8k"
 			(at 170.18 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4212,7 +3962,7 @@
 				)
 			)
 		)
-		(property "Description" "CRGH2512J33K"
+		(property "Description" "45J6K8E"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)

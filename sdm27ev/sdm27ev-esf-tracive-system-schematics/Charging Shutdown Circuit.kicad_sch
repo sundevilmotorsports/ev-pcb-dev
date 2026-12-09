@@ -8482,6 +8482,12 @@
 					(unit 1)
 				)
 			)
+			(project "Charging TS Schematic"
+				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348/6fb25d49-21f7-458a-b150-060e331aec6e"
+					(reference "D4")
+					(unit 1)
+				)
+			)
 		)
 	)
 	(symbol
@@ -8810,6 +8816,12 @@
 		(instances
 			(project "TS System Schematic"
 				(path "/b2aeb17e-134d-4155-8140-6b03f1864ab3/8949d33a-b98a-43ca-b87d-179eb107db00/6fb25d49-21f7-458a-b150-060e331aec6e"
+					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+			(project "Charging TS Schematic"
+				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348/6fb25d49-21f7-458a-b150-060e331aec6e"
 					(reference "#PWR06")
 					(unit 1)
 				)
@@ -10762,6 +10774,12 @@
 		(instances
 			(project "TS System Schematic"
 				(path "/b2aeb17e-134d-4155-8140-6b03f1864ab3/8949d33a-b98a-43ca-b87d-179eb107db00/6fb25d49-21f7-458a-b150-060e331aec6e"
+					(reference "K15")
+					(unit 1)
+				)
+			)
+			(project "Charging TS Schematic"
+				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348/6fb25d49-21f7-458a-b150-060e331aec6e"
 					(reference "K15")
 					(unit 1)
 				)

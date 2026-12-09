@@ -934,6 +934,145 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:+12V"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+12V"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+12V\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+12V_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+12V_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:Earth"
 			(power global)
 			(pin_numbers
@@ -1373,7 +1512,7 @@
 	)
 	(text "CANBUS\n"
 		(exclude_from_sim no)
-		(at 142.24 48.26 0)
+		(at 142.748 44.704 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -2025,6 +2164,16 @@
 	)
 	(wire
 		(pts
+			(xy 259.08 128.27) (xy 259.08 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b3a95a8-35cb-42c6-ac26-ca0692e94933")
+	)
+	(wire
+		(pts
 			(xy 198.12 114.3) (xy 193.04 114.3)
 		)
 		(stroke
@@ -2109,7 +2258,7 @@
 	)
 	(polyline
 		(pts
-			(xy 160.02 43.18) (xy 160.02 48.26)
+			(xy 160.02 43.18) (xy 160.02 44.45)
 		)
 		(stroke
 			(width 0.381)
@@ -2297,17 +2446,6 @@
 		)
 		(uuid "820fb66d-d2fd-445e-bb2b-36a3cc5ba538")
 	)
-	(polyline
-		(pts
-			(xy 274.32 58.42) (xy 274.32 156.21)
-		)
-		(stroke
-			(width 0.381)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "833ca09b-31a6-4eb4-a993-9c1f06c0e204")
-	)
 	(wire
 		(pts
 			(xy 219.71 120.65) (xy 228.6 120.65)
@@ -2329,6 +2467,16 @@
 			(color 21 205 210 1)
 		)
 		(uuid "851674f0-92c6-41a8-9b2f-a9ebf61bc931")
+	)
+	(wire
+		(pts
+			(xy 147.32 49.53) (xy 161.29 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "85f3cf16-ce66-4e3f-88f9-b9cb7b2da964")
 	)
 	(polyline
 		(pts
@@ -2405,17 +2553,6 @@
 		)
 		(uuid "8d0baf33-ef12-4707-ac39-3ad13ea313f1")
 	)
-	(polyline
-		(pts
-			(xy 269.24 156.21) (xy 274.32 156.21)
-		)
-		(stroke
-			(width 0.381)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "8e6582e8-7efc-480d-9179-9e4150aace4f")
-	)
 	(wire
 		(pts
 			(xy 222.25 140.97) (xy 251.46 140.97)
@@ -2451,7 +2588,7 @@
 	)
 	(polyline
 		(pts
-			(xy 147.32 48.26) (xy 160.02 48.26)
+			(xy 147.32 44.45) (xy 160.02 44.45)
 		)
 		(stroke
 			(width 0.381)
@@ -2543,7 +2680,7 @@
 	)
 	(polyline
 		(pts
-			(xy 274.32 35.56) (xy 175.26 35.56)
+			(xy 209.55 35.56) (xy 175.26 35.56)
 		)
 		(stroke
 			(width 0.381)
@@ -2562,17 +2699,6 @@
 			(color 21 205 210 1)
 		)
 		(uuid "b156e61e-720f-4ce7-9c6f-5d2361e24bba")
-	)
-	(polyline
-		(pts
-			(xy 274.32 58.42) (xy 274.32 35.56)
-		)
-		(stroke
-			(width 0.381)
-			(type solid)
-			(color 0 0 0 1)
-		)
-		(uuid "b3e00340-d67b-4492-bc4b-bbe29a1d2aed")
 	)
 	(wire
 		(pts
@@ -2768,6 +2894,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 48.26) (xy 161.29 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab5c55f-a09b-4aa8-b7ed-ee64a482b0ea")
+	)
+	(wire
+		(pts
 			(xy 219.71 132.08) (xy 219.71 120.65)
 		)
 		(stroke
@@ -2861,6 +2997,16 @@
 		)
 		(uuid "ef3371a5-787b-4a4f-8dff-c965b751b952")
 	)
+	(label "12V_Charge_Pwr"
+		(at 147.32 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2fd17dbf-5aac-49b3-bd1f-45a572ac3ff5")
+	)
 	(label "Proximity Detect"
 		(at 114.3 41.91 0)
 		(effects
@@ -2900,6 +3046,16 @@
 			(justify left bottom)
 		)
 		(uuid "e02e76ec-8fb3-4ca0-9cf6-1c9eb27a25dd")
+	)
+	(label "12V_Charge_Pwr"
+		(at 259.08 144.78 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ecb241ae-294a-4b41-8fd2-c02fdc6b35e7")
 	)
 	(global_label "TSMP2"
 		(shape input)
@@ -3560,6 +3716,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 259.08 128.27 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "376e9412-621c-4e2e-9172-3a61038b3726")
+		(property "Reference" "#PWR014"
+			(at 259.08 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12V_Charge_Pwr"
+			(at 259.08 124.46 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 259.08 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 259.08 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 259.08 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b802b311-5e8b-4b63-9c91-979657047766")
+		)
+		(instances
+			(project "Charging TS Schematic"
+				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Fuse")
 		(at 83.82 140.97 0)
 		(unit 1)
@@ -3858,6 +4091,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 161.29 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "56d959da-66cb-43bc-beee-31fff43a7781")
+		(property "Reference" "#PWR013"
+			(at 161.29 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12V_Charge_Pwr"
+			(at 161.29 44.958 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 161.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "37ba1a2f-5c17-4a4e-9540-b8e0daec0406")
+		)
+		(instances
+			(project "Charging TS Schematic"
+				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:Battery")
 		(at 53.34 132.08 270)
 		(unit 1)
@@ -3972,6 +4282,83 @@
 			(project "Charging TS Schematic"
 				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348"
 					(reference "BT2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:Earth")
+		(at 161.29 49.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68428952-c4f7-4f5c-9e45-ee974c0de417")
+		(property "Reference" "#PWR018"
+			(at 161.29 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Gnd"
+			(at 161.29 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"Earth\""
+			(at 161.29 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dbdd141c-8523-4a62-83be-079a8071d580")
+		)
+		(instances
+			(project "Charging TS Schematic"
+				(path "/f60f8b7d-4f4c-45d6-9fd0-140c93308348"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -5397,4 +5784,5 @@
 			(page "1")
 		)
 	)
+	(embedded_fonts no)
 )

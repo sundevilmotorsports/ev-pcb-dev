@@ -646,13 +646,18 @@
       {
         "filename": "highvoltageindicator_2026.kicad_sch",
         "name": "highvoltageindicator_2026",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "791bedc7-ef25-4412-9494-b7d0090ea594"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "791bedc7-ef25-4412-9494-b7d0090ea594",
+      "highvoltageindicator_2026"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
