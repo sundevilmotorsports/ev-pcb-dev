@@ -438,7 +438,7 @@
 		)
 		(uuid "478d0f50-f5fa-40b9-b2a7-6ef1b372bcf1")
 	)
-	(text "AWG 1\n"
+	(text "AWG 2"
 		(exclude_from_sim no)
 		(at 200.406 61.722 0)
 		(effects
@@ -684,7 +684,7 @@
 		)
 		(uuid "a123b886-46b6-45e8-acf7-823d322dad6e")
 	)
-	(text "AWG 1\n"
+	(text "AWG 2"
 		(exclude_from_sim no)
 		(at 201.676 46.228 0)
 		(effects
@@ -724,7 +724,7 @@
 		)
 		(uuid "b1e248cf-64c1-4f62-9403-36e0cc6fe805")
 	)
-	(text "AWG 1\n"
+	(text "AWG 2"
 		(exclude_from_sim no)
 		(at 200.66 53.848 0)
 		(effects
