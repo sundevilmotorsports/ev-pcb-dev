@@ -1659,7 +1659,7 @@
 		)
 		(uuid "e05f5d8e-5985-4abe-8c84-cf8dbf0dd960")
 	)
-	(text "Amphenol\nHVSL1000022A1HB"
+	(text "Amphenol\nHVSL630022A106"
 		(exclude_from_sim no)
 		(at 232.156 66.294 0)
 		(effects
@@ -5397,5 +5397,4 @@
 			(page "1")
 		)
 	)
-	(embedded_fonts no)
 )
