@@ -497,7 +497,7 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "warning",
+      "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
@@ -545,28 +545,26 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.15,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "Power",
+        "name": "CAN",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 0,
+        "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.5,
+        "track_width": 0.25,
         "tuning_profile": "",
-        "via_diameter": 0.8,
-        "via_drill": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
         "wire_width": 6
       },
       {
         "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
@@ -583,21 +581,20 @@
       },
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
-        "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
         "line_style": 0,
         "microvia_diameter": 0.3,
         "microvia_drill": 0.1,
-        "name": "CAN",
+        "name": "Power",
         "pcb_color": "rgba(0, 0, 0, 0.000)",
-        "priority": 2,
+        "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.25,
+        "track_width": 0.5,
         "tuning_profile": "",
-        "via_diameter": 0.6,
-        "via_drill": 0.3,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
         "wire_width": 6
       }
     ],
@@ -869,17 +866,13 @@
         "uuid": "d441a572-91af-4340-8857-bf48db1d2fcc"
       }
     ],
-    "used_designators": "SW1-2,D1,D3-16,#PWR1-32,#PWR41-42,#PWR44-70,#PWR72,#PWR74-129,#PWR412-422,R1-4,R20-40,R42-49,R52-81,R89-91,#FLG1-5,#FLG7-13,#FLG402,J3-4,J6,J8-9,C1-18,C25-42,C56-70,U1-2,U7-14,Q1-7,BLACK_TP1,IC1-2,IC4,L1,TP1-2,TP8,CN8,CN11,RED_TP1,FB2,Y2",
+    "used_designators": "SW1-2,D1,D3-16,D21-24,#PWR1-36,#PWR41-42,#PWR44-70,#PWR72,#PWR74-129,#PWR412-422,R1-4,R20-40,R42-49,R52-81,R89-106,#FLG1-5,#FLG7-13,#FLG402,J3-4,J6,J8-9,C1-18,C25-42,C56-81,U1-2,U7-15,Q1-7,BLACK_TP1,IC1-2,IC4,L1,TP1-2,TP8,CN8,CN11,RED_TP1,FB2,Y2",
     "variants": []
   },
   "sheets": [
     [
       "d441a572-91af-4340-8857-bf48db1d2fcc",
       "SDM27_VCU"
-    ],
-    [
-      "5fac3693-f5b7-49a3-8340-a9b58e2f3dd2",
-      "Untitled Sheet"
     ]
   ],
   "text_variables": {},
