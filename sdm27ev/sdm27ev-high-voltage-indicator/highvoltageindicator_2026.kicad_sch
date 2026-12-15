@@ -321,6 +321,214 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D2"
+				(at 1.2701 -2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "BAS116"
+				(at -1.2699 -2.54 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+				(at 0.254 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.nexperia.com/product/BAS116"
+				(at -0.254 9.398 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0.508 13.462 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 5.334 1.524 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at -0.508 -11.176 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 0 2.54 270)
+					(length 2.54)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1491,16 +1699,16 @@
 		(uuid "4ab9bcbf-4ae4-4847-a99a-81692484e4a9")
 	)
 	(junction
+		(at 147.32 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7451e63e-92f1-4bc3-b75e-aec2d599c5c5")
+	)
+	(junction
 		(at 147.32 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99f5a817-a8ac-4166-8340-7e585cf8a9a0")
-	)
-	(junction
-		(at 147.32 96.52)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b1cf5a38-cc22-4672-8c4e-721404821f35")
 	)
 	(junction
 		(at 87.63 133.35)
@@ -1926,6 +2134,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 96.52) (xy 147.32 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a32dc1df-8ab0-492f-85f5-710ae42db240")
+	)
+	(wire
+		(pts
 			(xy 124.46 107.95) (xy 124.46 133.35)
 		)
 		(stroke
@@ -2016,6 +2234,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 107.95) (xy 147.32 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee8ac1c-c00c-4227-8959-f79044ef6646")
+	)
+	(wire
+		(pts
 			(xy 69.85 46.99) (xy 78.74 46.99)
 		)
 		(stroke
@@ -2033,16 +2261,6 @@
 			(type default)
 		)
 		(uuid "e9a1d0f9-0661-43e0-8976-3b20874188dc")
-	)
-	(wire
-		(pts
-			(xy 147.32 96.52) (xy 147.32 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f240f906-4535-4f69-b37a-564331143ba0")
 	)
 	(wire
 		(pts
@@ -2562,7 +2780,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "DEMO KICAD1111:RESAD2994W102L2380D870"
 			(at 165.862 63.5 90)
 			(hide yes)
 			(show_name no)
@@ -2573,7 +2791,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.si/en/products/detail/te-connectivity-passive-product/CRGH2512J33K/2386150?utm_source=chatgpt.com"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/ohmite/45J6K8E/1125034"
 			(at 167.64 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -3496,6 +3714,113 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:D")
+		(at 147.32 101.6 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d9aa313-8cea-4999-8d1e-ec0797fe0e70")
+		(property "Reference" "D2"
+			(at 149.86 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BAS116"
+			(at 149.86 102.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 161.29 101.346 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.nexperia.com/product/BAS116"
+			(at 137.922 101.854 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diode"
+			(at 133.858 101.092 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 145.796 96.266 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 158.496 102.108 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "de2fe79b-7e38-4e6a-a0e7-8eab2f79b811")
+		)
+		(pin "1"
+			(uuid "d0bbb997-0191-413b-8a9a-e0b016404ef9")
+		)
+		(pin "3"
+			(uuid "0f5886e8-3adf-4908-b6c2-c6ddaef63181")
+		)
+		(instances
+			(project "highvoltageindicator_2026"
+				(path "/791bedc7-ef25-4412-9494-b7d0090ea594"
+					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 120.65 104.14 180)
 		(unit 1)
@@ -3691,7 +4016,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "DEMO KICAD1111:RESAD2994W102L2380D870"
 			(at 165.862 77.47 90)
 			(hide yes)
 			(show_name no)
@@ -3702,7 +4027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.si/en/products/detail/te-connectivity-passive-product/CRGH2512J33K/2386150?utm_source=chatgpt.com"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/ohmite/45J6K8E/1125034"
 			(at 167.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -3940,7 +4265,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
+		(property "Footprint" "DEMO KICAD1111:RESAD2994W102L2380D870"
 			(at 165.862 54.61 90)
 			(hide yes)
 			(show_name no)
@@ -3951,7 +4276,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.digikey.si/en/products/detail/te-connectivity-passive-product/CRGH2512J33K/2386150"
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/ohmite/45J6K8E/1125034"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)
