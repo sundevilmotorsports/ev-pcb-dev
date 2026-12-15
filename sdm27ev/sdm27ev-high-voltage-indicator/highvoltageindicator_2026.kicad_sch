@@ -321,214 +321,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:D"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 1.016)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D2"
-				(at -1.2701 2.54 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BAS116"
-				(at 1.2699 2.54 90)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at -1.524 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.nexperia.com/product/BAS116"
-				(at -1.524 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Diode"
-				(at 0.762 -6.096 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Device" "D"
-				(at -0.762 -7.366 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Sim.Pins" "1=K 2=A"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "diode"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "D_0_1"
-				(polyline
-					(pts
-						(xy -1.27 1.27) (xy -1.27 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 0) (xy -1.27 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "D_1_1"
-				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin no_connect line
-					(at 0 2.54 270)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
-					(name "K"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Device:R"
 			(pin_numbers
 				(hide yes)
@@ -1620,135 +1412,47 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "4."
+	(text "45J6K8E"
 		(exclude_from_sim no)
-		(at 181.61 85.09 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "35f2b776-3863-4ee9-939b-3ef3d788613a")
-	)
-	(text ""
-		(exclude_from_sim no)
-		(at 60.96 58.42 0)
+		(at 161.29 77.724 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
-		(uuid "944c5e37-fd36-4705-b3d3-d6dac7af23c3")
+		(uuid "36cc8479-acef-4869-b990-86efac323292")
 	)
-	(text "1."
+	(text "45J6K8E"
 		(exclude_from_sim no)
-		(at 74.93 90.17 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "d4d6b5b4-ef6b-4ea4-a649-018870684948")
-	)
-	(text "2."
-		(exclude_from_sim no)
-		(at 134.62 80.01 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "ddc3f652-0b8c-4a65-bdd5-46c88aa5f25c")
-	)
-	(text "3."
-		(exclude_from_sim no)
-		(at 153.67 106.68 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "ef57a77b-49ad-494d-b8d9-afe1c3d01380")
-	)
-	(text_box "3. This block protects the Comparators IN+ input mentioned earlier. At lower voltages (50V-60V), D2 seperates U3 and ensures IN+ has accurate voltage reading dictated entirely by the voltage divider, ensuring a consistent high output at around 55V from the tractive system. At higher voltages, D2 becomes forward biased, allowing U3 to clamp\nIN+ and prevent excessive input voltage. At 380V IN+ measures around 3V."
-		(exclude_from_sim no)
-		(at 233.68 82.9969 0)
-		(size 39.37 28.4838)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
+		(at 161.036 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
 		)
-		(uuid "12e63ec3-8f6e-4e2e-ae02-d2c90c1c1eff")
+		(uuid "69a1b01d-fc36-44cf-855c-cc6c31f333e3")
 	)
-	(text_box "1. This first block is to provide a stable 4.096V supply to the comparator. R1-R4 limit current and U2 provides a steady regulated voltage. C1 is a supply decoupling capaictor to filter fast disturbances and absorb transients."
+	(text "45J6K8E"
 		(exclude_from_sim no)
-		(at 233.68 26.67 0)
-		(size 38.1 17.78)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
+		(at 161.29 54.864 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left top)
 		)
-		(uuid "3bb5f717-a425-4799-af3c-3155c5835002")
+		(uuid "9b31694f-6fe4-4ca2-aa83-1ab8eceefb3e")
 	)
-	(text_box "2. R5-R8 and R12 create a voltage divider for our compartator input. The comparator uses its internal 1.242V reference. At approximately 55V, the compators input reaches its reference voltage and outputs a high digital signal to the MOSFET."
+	(text "Three 6.8k Current limiting resistors\nImax = 378/20400 = 18.53mA\nEach rated for 5W; P=(.01853^2)(20400)/3\nP = 2.31W per resistor.\n"
 		(exclude_from_sim no)
-		(at 233.68 53.85 0)
-		(size 38.1 17.27)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
+		(at 199.644 71.374 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
 			)
-			(justify left top)
 		)
-		(uuid "6088e949-4187-4758-aa57-1d56f8e22eeb")
-	)
-	(text_box "4. This block turns the LED on and off using the comparator's output signal to control the MOSFET. R9-R11 limit LED current and distribute voltage/power stress. R13 is the MOSFET gate resistor and limits the brief current when the comparator charges or discharges Q1's gate capacitance. R14 is a pull-down resistor that ensures Q1's gate voltage is pulled toward HV− when U1 is not driving it, keeping the MOSFET OFF."
-		(exclude_from_sim no)
-		(at 233.68 118.11 0)
-		(size 39.37 28.4838)
-		(margins 0.9525 0.9525 0.9525 0.9525)
-		(stroke
-			(width 0)
-			(type solid)
-		)
-		(fill
-			(type none)
-		)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left top)
-		)
-		(uuid "c3e736f2-15d4-42a5-bd94-8d1d72e40f00")
+		(uuid "b8022f6a-b73e-4410-a6d0-10e144e3d49e")
 	)
 	(junction
 		(at 124.46 93.98)
@@ -1793,6 +1497,12 @@
 		(uuid "99f5a817-a8ac-4166-8340-7e585cf8a9a0")
 	)
 	(junction
+		(at 147.32 96.52)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b1cf5a38-cc22-4672-8c4e-721404821f35")
+	)
+	(junction
 		(at 87.63 133.35)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1803,12 +1513,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c71f9156-4525-4448-8793-d30e316bc107")
-	)
-	(junction
-		(at 147.32 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "cc4fc4e1-7d9e-47ac-a9cf-ffb8ea8209ce")
 	)
 	(junction
 		(at 78.74 133.35)
@@ -2022,16 +1726,6 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 104.14) (xy 147.32 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "47692ef4-4ab5-49e7-984a-3ab1ed0e6bcf")
-	)
-	(wire
-		(pts
 			(xy 167.64 81.28) (xy 167.64 92.71)
 		)
 		(stroke
@@ -2052,7 +1746,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 95.25) (xy 147.32 95.25)
+			(xy 90.17 96.52) (xy 147.32 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2342,6 +2036,16 @@
 	)
 	(wire
 		(pts
+			(xy 147.32 96.52) (xy 147.32 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f240f906-4535-4f69-b37a-564331143ba0")
+	)
+	(wire
+		(pts
 			(xy 86.36 76.2) (xy 86.36 95.25)
 		)
 		(stroke
@@ -2362,7 +2066,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 83.82) (xy 90.17 95.25)
+			(xy 90.17 83.82) (xy 90.17 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2423,7 +2127,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Molex_Micro-Fit"
+		(property "Value" "Molex_Micro-Fit_3.0_0436500215"
 			(at 175.26 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2847,7 +2551,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "6.8k"
 			(at 170.18 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2880,7 +2584,7 @@
 				)
 			)
 		)
-		(property "Description" "CRGH2512J33K"
+		(property "Description" "45J6K8E"
 			(at 167.64 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -2983,113 +2687,6 @@
 			(project "highvoltageindicator_2026"
 				(path "/791bedc7-ef25-4412-9494-b7d0090ea594"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:D")
-		(at 147.32 100.33 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "61949dc1-d771-45e2-8296-4346a121bbd4")
-		(property "Reference" "D2"
-			(at 149.86 99.0599 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "BAS116"
-			(at 149.86 101.5999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 157.48 101.854 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.nexperia.com/product/BAS116"
-			(at 157.48 101.854 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diode"
-			(at 153.416 99.568 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 154.686 101.092 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 151.13 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "4a0782b6-64cb-46c4-a8f8-27327d02a032")
-		)
-		(pin "1"
-			(uuid "47ae2723-4a39-401f-af57-9e852d8af1ba")
-		)
-		(pin "2"
-			(uuid "b4226aa4-1c8d-40a3-9135-745061d1fcf5")
-		)
-		(instances
-			(project "highvoltageindicator_2026"
-				(path "/791bedc7-ef25-4412-9494-b7d0090ea594"
-					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -3199,7 +2796,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "LM4040A41IDBZR"
+		(property "Value" "LM4060A41EDBZR"
 			(at 59.182 115.316 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4083,7 +3680,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "6.8k"
 			(at 170.18 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4116,7 +3713,7 @@
 				)
 			)
 		)
-		(property "Description" "CRGH2512J33K"
+		(property "Description" "45J6K8E"
 			(at 167.64 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -4332,7 +3929,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "33k"
+		(property "Value" "6.8k"
 			(at 170.18 55.8799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4365,7 +3962,7 @@
 				)
 			)
 		)
-		(property "Description" "CRGH2512J33K"
+		(property "Description" "45J6K8E"
 			(at 167.64 54.61 0)
 			(hide yes)
 			(show_name no)
