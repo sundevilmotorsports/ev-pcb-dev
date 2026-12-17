@@ -12456,7 +12456,7 @@
 		)
 		(uuid "7aa60039-9a64-43b8-8ac0-5e364c80f95d")
 	)
-	(text "MCU decoupling: C43-C46 one per VDD pin (16/32/48/64),\nC48 bulk."
+	(text "MCU decoupling: one cap per VDD pin,\nC48 bulk."
 		(exclude_from_sim no)
 		(at 532.13 261.874 0)
 		(effects
