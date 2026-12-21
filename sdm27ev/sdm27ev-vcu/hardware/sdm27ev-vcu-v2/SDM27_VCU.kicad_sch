@@ -12221,6 +12221,18 @@
 		)
 		(uuid "074a3f9b-d299-4e2e-82fa-c8997d74526f")
 	)
+	(text "change to 80 pins\n"
+		(exclude_from_sim no)
+		(at 687.832 184.404 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "0989a267-9f5c-4d66-bb56-6e67576d2631")
+	)
 	(text "Data\n"
 		(exclude_from_sim no)
 		(at 17.272 184.912 0)
@@ -12273,7 +12285,7 @@
 		)
 		(uuid "28a531c9-0465-4041-9711-afd0c80ea152")
 	)
-	(text "may remove \n"
+	(text ""
 		(exclude_from_sim no)
 		(at 259.334 108.712 0)
 		(effects
@@ -12333,6 +12345,18 @@
 		)
 		(uuid "3a1f115d-5a53-4f94-8885-33dca8477fad")
 	)
+	(text "indication lights\n"
+		(exclude_from_sim no)
+		(at 166.878 369.316 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "3a4c2bb0-4305-4709-b11b-91431fa12dbd")
+	)
 	(text "P to GND plane, multiple vias\n"
 		(exclude_from_sim no)
 		(at 112.522 179.07 0)
@@ -12342,6 +12366,18 @@
 			)
 		)
 		(uuid "3cc984f7-685f-42b8-b41d-804d47e8004a")
+	)
+	(text "imd\n"
+		(exclude_from_sim no)
+		(at 533.908 32.004 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "3f1b4339-fe5a-4417-8d51-6f5b15be7aec")
 	)
 	(text "SWD (ARM Cortex 10-pin, 1.27mm).\nConnector TBD with team probe either\nShrouded 1.27 mm 2x5 header (drawn now)	\nTag-Connect pads	\nPlain 2.54 mm pin header"
 		(exclude_from_sim no)
@@ -12380,7 +12416,7 @@
 	)
 	(text "Motor Controller\n"
 		(exclude_from_sim no)
-		(at 11.938 130.81 0)
+		(at 22.606 130.302 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -12434,6 +12470,18 @@
 			(justify left bottom)
 		)
 		(uuid "64e9d017-20bf-412f-97e3-74f36cca7a31")
+	)
+	(text "512 KB flash\n128 KB SRAM\ncheck with illya \n"
+		(exclude_from_sim no)
+		(at 666.75 201.676 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 1.016)
+				(bold yes)
+			)
+		)
+		(uuid "6d7b22bd-5d9d-4cfd-9d04-af677784af59")
 	)
 	(text "R77/R79 (200k) on ILIM set each output's\ncurrent limit to about 130 mA"
 		(exclude_from_sim no)
@@ -12622,6 +12670,18 @@
 		)
 		(uuid "c7574dd5-e05b-401b-9ce6-480dcc37c1cf")
 	)
+	(text "tssi"
+		(exclude_from_sim no)
+		(at 534.924 39.37 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "ca9450b5-82f6-4844-abfe-af2bdebc77b3")
+	)
 	(text "Connector to car"
 		(exclude_from_sim no)
 		(at 240.538 103.378 0)
@@ -12633,6 +12693,18 @@
 		)
 		(uuid "cc76630e-124f-4a91-b57b-2d224764801a")
 	)
+	(text "12v\n"
+		(exclude_from_sim no)
+		(at 483.87 80.518 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "cfd4617d-3e7f-4174-962e-ef949958af85")
+	)
 	(text "VCU-A: power, CAN, pedal and spare sensors"
 		(exclude_from_sim no)
 		(at 128.524 145.415 0)
@@ -12643,6 +12715,18 @@
 			(justify left bottom)
 		)
 		(uuid "d24a2058-a683-460b-afce-ab9cf30b177a")
+	)
+	(text "rtm lights\n"
+		(exclude_from_sim no)
+		(at 534.924 46.482 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "d2dac455-56d3-40cf-989a-f1b610a4c0aa")
 	)
 	(text "3V3 REG"
 		(exclude_from_sim no)
@@ -12708,6 +12792,18 @@
 		)
 		(uuid "efe10a05-3458-4e8e-a9b6-7f843f91657f")
 	)
+	(text "dash/bms"
+		(exclude_from_sim no)
+		(at 533.4 54.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "f447c3ae-b120-4cd6-8851-e287375eca46")
+	)
 	(text "Spare Sensor Power"
 		(exclude_from_sim no)
 		(at 159.004 293.116 0)
@@ -12719,6 +12815,18 @@
 			(justify left bottom)
 		)
 		(uuid "f71bcab2-0b3e-4124-99c0-ec9834a64d59")
+	)
+	(text "breakout connector. jst. or headers"
+		(exclude_from_sim no)
+		(at 258.572 122.428 0)
+		(effects
+			(font
+				(size 5.08 5.08)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "f8dc9e5f-916f-448d-875b-63bd71a819cd")
 	)
 	(text_box "Voltage Divider Desmos Link"
 		(exclude_from_sim no)
@@ -42825,7 +42933,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "10k"
 			(at 513.461 52.451 90)
 			(show_name no)
 			(do_not_autoplace no)
