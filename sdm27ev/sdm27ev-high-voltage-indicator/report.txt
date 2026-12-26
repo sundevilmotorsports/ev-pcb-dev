@@ -1,0 +1,3 @@
+Changed footprint R9 from 'Resistor_SMD:R_2512_6332Metric' to 'Resistor_THT:RESAD2994W102L2380D870': : OK
+Changed footprint R10 from 'Resistor_SMD:R_2512_6332Metric' to 'Resistor_THT:RESAD2994W102L2380D870': : OK
+Changed footprint R11 from 'Resistor_SMD:R_2512_6332Metric' to 'Resistor_THT:RESAD2994W102L2380D870': : OK
