@@ -12,6 +12,129 @@
 		(comment 2 "Q pins: G=1 S=2 D=3. Verify relay pads against Same Sky PR22 footprint")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x08"
 			(pin_names
 				(offset 1.016)
@@ -2167,6 +2290,12 @@
 		(uuid "fc61a9a8-e7df-4b85-bb49-d96ae577accb")
 	)
 	(junction
+		(at 210.82 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0c1c423e-d626-4497-8da7-476d4fd85e13")
+	)
+	(junction
 		(at 111.76 198.12)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2189,6 +2318,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3a98bcba-585a-4885-ac95-2ecab8eae7cc")
+	)
+	(junction
+		(at 59.69 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4cce32a1-1f0f-45db-952d-12c295fd3730")
 	)
 	(junction
 		(at 101.6 93.98)
@@ -2225,6 +2360,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "95a31d22-5764-4e73-9f9b-e3eadc38069e")
+	)
+	(junction
+		(at 135.89 63.5)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "95f8601d-b6fb-4102-b5de-cafc2d21b359")
 	)
 	(junction
 		(at 25.4 86.36)
@@ -2360,7 +2501,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 63.5) (xy 63.5 63.5)
+			(xy 38.1 63.5) (xy 59.69 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2550,7 +2691,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 63.5) (xy 215.9 63.5)
+			(xy 190.5 63.5) (xy 210.82 63.5)
 		)
 		(stroke
 			(width 0)
@@ -2727,6 +2868,16 @@
 			(type default)
 		)
 		(uuid "6ac0b51c-3c51-411e-9a4c-cb7ed0513be9")
+	)
+	(wire
+		(pts
+			(xy 210.82 63.5) (xy 215.9 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b456cb9-175d-4a42-b8d8-f9f4082f69bb")
 	)
 	(wire
 		(pts
@@ -2930,6 +3081,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 63.5) (xy 63.5 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae4a22d2-c132-4d74-bcd7-06e77bb791e9")
+	)
+	(wire
+		(pts
 			(xy 127 93.98) (xy 127 95.25)
 		)
 		(stroke
@@ -3000,7 +3161,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 63.5) (xy 139.7 63.5)
+			(xy 114.3 63.5) (xy 135.89 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3187,6 +3348,16 @@
 			(type default)
 		)
 		(uuid "ee4be52e-0713-49cb-837d-09c60e1b38ef")
+	)
+	(wire
+		(pts
+			(xy 135.89 63.5) (xy 139.7 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eebfd081-791c-43eb-b390-5fa85658f6d7")
 	)
 	(wire
 		(pts
@@ -4918,6 +5089,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 135.89 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "68f9e9b7-beda-4bce-a8a3-f6976d2d5278")
+		(property "Reference" "TP2"
+			(at 138.43 58.9279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 138.43 61.4679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+			(at 140.97 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 140.97 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 135.89 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e18f3f55-5b74-4090-9c5a-63183f7dcaae")
+		)
+		(instances
+			(project "Shutdown_Circuitv2"
+				(path "/513b5a47-3586-4f49-bad6-acc874dae242"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 58.42 205.74 90)
 		(unit 1)
@@ -5485,6 +5735,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 210.82 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9d63f15d-f6b6-446b-991d-d4aeb99471ae")
+		(property "Reference" "TP3"
+			(at 213.36 58.9279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 213.36 61.4679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+			(at 215.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 210.82 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc09eec2-b28e-44f5-8241-3300d3dc472f")
+		)
+		(instances
+			(project "Shutdown_Circuitv2"
+				(path "/513b5a47-3586-4f49-bad6-acc874dae242"
+					(reference "TP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 71.12 213.36 0)
 		(unit 1)
@@ -5816,6 +6145,85 @@
 			(project "Shutdown_Circuitv2"
 				(path "/513b5a47-3586-4f49-bad6-acc874dae242"
 					(reference "K1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 59.69 63.5 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a57570b4-2c46-43c8-aa0c-130f7a7b1e2d")
+		(property "Reference" "TP1"
+			(at 62.23 58.9279 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 62.23 61.4679 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5005-5009_Compact"
+			(at 64.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 59.69 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b657c94-18c1-4216-bc02-e66df0a71d3e")
+		)
+		(instances
+			(project "Shutdown_Circuitv2"
+				(path "/513b5a47-3586-4f49-bad6-acc874dae242"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
